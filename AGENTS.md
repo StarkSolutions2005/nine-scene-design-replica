@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- The landing is a master template: bracket markers such as `[NOMBRE_EMPRESA]` stay as literal strings in `src/routes/index.tsx` and `src/routes/__root.tsx`, never interpolated or split. Why: they are replaced by an automatic find-and-replace afterwards.
