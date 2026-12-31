@@ -127,7 +127,7 @@ function Index() {
       <main>
         {/* 2. Hero */}
         <section id="inicio" className="bg-mesh-hero relative px-5 pt-28 pb-16 sm:px-6 sm:pt-36 lg:pb-24">
-          <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+          <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.12fr_0.88fr] lg:gap-12">
             <div className="min-w-0">
               <Reveal>
                 <span className="inline-flex items-center gap-2.5 rounded-full border border-border bg-background/70 px-3.5 py-1.5 text-xs font-semibold text-foreground/80 shadow-soft backdrop-blur-md sm:text-sm">
